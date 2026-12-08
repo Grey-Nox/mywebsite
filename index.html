@@ -1,1 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swaroop Shinde (Grey-Nox)</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --fg: #e5e5e5;
+      --muted: #8a8a8a;
+      --accent: #33ff33;
+      --border: #262626;
+    }
 
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--fg);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 15px;
+      line-height: 1.65;
+      max-width: 72ch;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 0 0 0.25rem 0;
+      color: #ffffff;
+    }
+
+    h2 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin: 2.25rem 0 0.75rem 0;
+    }
+
+    p {
+      margin: 0 0 1rem 0;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin: 0 0 0.75rem 0;
+    }
+
+    nav a {
+      margin-right: 1.25rem;
+    }
+
+    a {
+      color: var(--fg);
+      text-decoration: underline;
+      text-decoration-color: var(--muted);
+      text-underline-offset: 3px;
+    }
+
+    a:hover, a:focus {
+      color: var(--accent);
+      text-decoration-color: var(--accent);
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    li {
+      margin-bottom: 1.1rem;
+    }
+
+    .project-title {
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+
+    .kv-grid {
+      display: grid;
+      grid-template-columns: 11ch 1fr;
+      gap: 0.4rem 1rem;
+    }
+
+    .kv-key {
+      color: var(--muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      margin-top: 3rem;
+      padding-top: 1rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>SWAROOP SHINDE <span class="meta">(Grey-Nox)</span></h1>
+    <p class="subtitle">Systems, Backend &amp; Embedded Robotics — First-Year Engineering Student</p>
+    <nav>
+      <a href="https://github.com/Grey-Nox" target="_blank" rel="noopener">github</a>
+      <a href="mailto:swaroop@example.com">email</a>
+      <a href="#projects">projects</a>
+      <a href="#env">environment</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>01 / Overview</h2>
+      <p>
+        I build backend services, Android utilities, and low-level control firmware for autonomous robots.
+        Focused on deterministic performance, minimal dependencies, and clean architecture across Python, C/C++, and Kotlin.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>02 / Selected Work</h2>
+      <ul>
+        <li>
+          <div>
+            <a class="project-title" href="https://github.com/Grey-Nox/SkillHound" target="_blank" rel="noopener">SkillHound</a>
+            <span class="meta">[Python / FastAPI / Next.js / Apache-2.0]</span>
+          </div>
+          <div>
+            Open-source platform for discovering, structuring, and applying modular skill definitions across LLM workflows. Built the REST API layer and repository architecture.
+          </div>
+        </li>
+
+        <li>
+          <div>
+            <span class="project-title">Autonomous Maze Solver (VoltX / Vyron)</span>
+            <span class="meta">[C++ / Arduino / PID / Frontier-BFS]</span>
+          </div>
+          <div>
+            Firmware for a differential-drive robot (N20 motors, TB6612FNG, 7-channel IR array). Implemented PID line tracking, virtual odometry, LSRB exploration, and 12x12 Frontier-BFS shortest-path solving for looped mazes with EEPROM persistence.
+          </div>
+        </li>
+
+        <li>
+          <div>
+            <span class="project-title">Latent Android</span>
+            <span class="meta">[Kotlin / Jetpack Compose / Room / CameraX]</span>
+          </div>
+          <div>
+            Accountability and focus utility using AccessibilityService app blocking, foreground timers, and low-FPS self-timelapse capture.
+          </div>
+        </li>
+
+        <li>
+          <div>
+            <a class="project-title" href="https://github.com/Grey-Nox/To-Do-Web-App" target="_blank" rel="noopener">Task Engine</a>
+            <span class="meta">[Python / Django / SQLite]</span>
+          </div>
+          <div>
+            Server-rendered task management application with user authentication and relational persistence.
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="stack">
+      <h2>03 / Technical Stack</h2>
+      <div class="kv-grid">
+        <div class="kv-key">languages</div>
+        <div>C, C++, Python, Kotlin, JavaScript, SQL</div>
+
+        <div class="kv-key">backend</div>
+        <div>FastAPI, Django, PostgreSQL, Supabase, REST</div>
+
+        <div class="kv-key">embedded</div>
+        <div>AVR (Arduino Uno/Nano), PID Control, Graph Search (BFS/LSRB)</div>
+
+        <div class="kv-key">tools</div>
+        <div>Git, Linux CLI, Bash, Docker, GCC/Make</div>
+      </div>
+    </section>
+
+    <section id="env">
+      <h2>04 / Environment</h2>
+      <div class="kv-grid">
+        <div class="kv-key">os</div>
+        <div>Arch Linux (dual-boot) / Linux Mint XFCE</div>
+
+        <div class="kv-key">wm</div>
+        <div>i3wm + polybar + rofi + picom</div>
+
+        <div class="kv-key">terminal</div>
+        <div>xterm (#000000 / high-contrast)</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>No cookies. No tracking. Zero external JS.</span>
+    <span>~3.4 KB uncompressed</span>
+  </footer>
+
+</body>
+</html>
