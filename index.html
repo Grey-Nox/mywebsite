@@ -6,11 +6,11 @@
   <title>Swaroop Shinde (Grey-Nox)</title>
   <style>
     :root {
-      --bg: #000000;
-      --fg: #e5e5e5;
-      --muted: #8a8a8a;
-      --accent: #33ff33;
-      --border: #262626;
+      --bg: #120e0b;
+      --fg: #e8e2dc;
+      --muted: #94897f;
+      --accent: #d99b52;
+      --border: #2b231d;
     }
 
     * {
@@ -19,6 +19,7 @@
 
     body {
       background-color: var(--bg);
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
       color: var(--fg);
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
       font-size: 15px;
@@ -39,7 +40,7 @@
       font-size: 1.25rem;
       font-weight: 700;
       margin: 0 0 0.25rem 0;
-      color: #ffffff;
+      color: #f5f0eb;
     }
 
     h2 {
@@ -88,7 +89,7 @@
 
     .project-title {
       font-weight: 700;
-      color: #ffffff;
+      color: #f5f0eb;
     }
 
     .meta {
@@ -123,7 +124,7 @@
 
   <header>
     <h1>SWAROOP SHINDE <span class="meta">(Grey-Nox)</span></h1>
-    <p class="subtitle">Backend, Android &amp; Embedded Robotics — First-Year Engineering Student</p>
+    <p class="subtitle">Backend &amp; Embedded Robotics — First-Year Engineering Student</p>
     <nav>
       <a href="https://github.com/Grey-Nox" target="_blank" rel="noopener">github</a>
       <a href="mailto:swaroop@example.com">email</a>
@@ -136,7 +137,7 @@
     <section id="about">
       <h2>01 / Overview</h2>
       <p>
-        I write control firmware for autonomous robots, Android utilities, and server-side web apps in C/C++, Python, and Kotlin.
+        I write control firmware for autonomous robots and server-side web apps in C/C++ and Python.
       </p>
     </section>
 
@@ -150,16 +151,6 @@
           </div>
           <div>
             Differential-drive robot firmware (N20 motors, TB6612FNG, 7-channel IR array). Implements PID line following, virtual odometry, LSRB path simplification, and 12x12 Frontier-BFS shortest-path solving for looped mazes with EEPROM storage.
-          </div>
-        </li>
-
-        <li>
-          <div>
-            <span class="project-title">Latent Android</span>
-            <span class="meta">[Kotlin / Jetpack Compose / Room / CameraX]</span>
-          </div>
-          <div>
-            Focus and accountability app using AccessibilityService app blocking, a foreground timer, and low-FPS self-timelapse recording.
           </div>
         </li>
 
@@ -179,10 +170,10 @@
       <h2>03 / Stack</h2>
       <div class="kv-grid">
         <div class="kv-key">languages</div>
-        <div>C, C++, Python, Kotlin, JavaScript, SQL</div>
+        <div>C, C++, Python, JavaScript, SQL</div>
 
         <div class="kv-key">frameworks</div>
-        <div>Django, FastAPI, Jetpack Compose</div>
+        <div>Django, FastAPI</div>
 
         <div class="kv-key">embedded</div>
         <div>Arduino (Uno / Nano), PID Control, Graph Search (BFS / LSRB)</div>
@@ -202,14 +193,14 @@
         <div>i3wm + polybar + rofi + picom</div>
 
         <div class="kv-key">terminal</div>
-        <div>xterm (#000000 / high-contrast)</div>
+        <div>xterm</div>
       </div>
     </section>
   </main>
 
   <footer>
     <span>No cookies. No tracking. Zero external JS.</span>
-    <span>~3.0 KB uncompressed</span>
+    <span>~2.9 KB uncompressed</span>
   </footer>
 
 </body>
