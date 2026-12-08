@@ -1,10 +1,25 @@
-from flask import Flask, send_from_directory
+import time
+from fastapi import FastAPI
+from fastapi.middleware.gzip import GZipMiddleware
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 
-app = Flask(__name__, static_folder='.', static_url_path='')
+app = FastAPI(title="Grey-Nox API")
+app.add_middleware(GZipMiddleware, minimum_size=500)
 
-@app.route('/')
-def home():
-    return send_from_directory('.', 'index.html')
+START_TIME = time.time()
 
-if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=10000)
+@app.get("/")
+async def home():
+    return FileResponse("index.html", headers={"Cache-Control": "no-cache"})
+
+@app.get("/api/status")
+async def status():
+    return {
+        "status": "online",
+        "uptime_seconds": round(time.time() - START_TIME, 2),
+        "stack": "Python / FastAPI / Uvicorn"
+    }
+
+
+app.mount("/", StaticFiles(directory="."), name="static")
